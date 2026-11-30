@@ -198,11 +198,20 @@ Class of 2026 · Honor Student · GPA: 3.16/4.00
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=azraksk&show_icons=true&hide_border=true&bg_color=00000000&title_color=D58BA5&text_color=888888&icon_color=D58BA5" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=azraksk&show_icons=true&theme=transparent&hide_border=true&title_color=D58BA5&icon_color=D58BA5" />
 
-<img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=azraksk&layout=compact&hide_border=true&bg_color=00000000&title_color=D58BA5&text_color=888888" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=azraksk&layout=compact&theme=transparent&hide_border=true&title_color=D58BA5" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=azraksk&theme=transparent&hide_border=true&ring=D58BA5&fire=D58BA5&currStreakLabel=D58BA5" />
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=azraksk&bg_color=00000000&color=D58BA5&line=D58BA5&point=D58BA5&area=true&hide_border=true" />
 
 </div>
+
 
 ---
 
