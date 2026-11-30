@@ -208,7 +208,7 @@ Class of 2026 · Honor Student · GPA: 3.16/4.00
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=azraksk&bg_color=00000000&color=D58BA5&line=D58BA5&point=D58BA5&area=true&hide_border=true" />
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=azraksk&theme=github-compact&hide_border=true&area=true&color=D58BA5&line=D58BA5)](https://github.com/azraksk)
 
 </div>
 
