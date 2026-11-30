@@ -1,13 +1,15 @@
+
 <div align="center">
 
-# Hi, I'm Yüsra Azra Demirel 👋
+# Hi, I'm Yüsra Azra Demirel
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Full-Stack+%26+Web+Developer)](https://git.io/typing-svg)
+**Computer Engineer · Software Developer · Independent App Developer**
 
-📍 Istanbul, Turkey · 🎓 4th-year Computer Engineering · 🔭 Open to internships & collaborations
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&pause=1500&color=E8A5BC&center=true&vCenter=true&width=650&lines=Building+digital+experiences;Mobile+%26+Full-Stack+Development;Immersive+Web+%26+Creative+Technology;Turning+ideas+into+real+products)](https://git.io/typing-svg)
 
-[![GitHub followers](https://img.shields.io/github/followers/azraksk?style=for-the-badge&logo=github&color=161b22&labelColor=0d1117)](https://github.com/azraksk?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/azraksk?style=for-the-badge&logo=github&color=161b22&labelColor=0d1117)](https://github.com/azraksk?tab=stars)
+Türkiye · B.Sc. in Computer Engineering · Class of 2026
+
+Open to full-time opportunities & collaborations
 
 </div>
 
@@ -15,92 +17,172 @@
 
 ## About Me
 
-I'm a **4th-year Computer Engineering** student passionate about **artificial intelligence**, **machine learning**, and **web development**. Through summer internships, I've gained hands-on experience in both **software** and **hardware** — from building ML-powered apps to working on embedded and IoT-style projects.
+I'm a Computer Engineering graduate and independent software developer interested in building meaningful digital products at the intersection of technology, design, and user experience.
 
-I enjoy turning ideas into working products: clean UIs on the frontend, solid logic on the backend, and data-driven features with Python and modern ML stacks.
+My experience spans mobile application development, full-stack web development, artificial intelligence, embedded systems, and immersive web experiences.
 
-- 🔭 Currently exploring **privacy-preserving systems**, **decentralized energy trading**, and **smart-city** applications
-- 🌱 Always learning: deep learning, Flask/React apps, and blockchain concepts
-- 💬 Ask me about **Python**, **React**, **ML pipelines**, or **internship projects**
-- 📫 Reach me via [GitHub Issues](https://github.com/azraksk/azraksk/issues) or connect on LinkedIn *(add your link below)*
+I enjoy taking projects from an initial idea to a fully functional product — from designing the interface and building the architecture to testing, deployment, and publication.
 
-<!-- Replace with your links when ready:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
--->
-
----
-
-## Tech Stack
-
-<div align="center">
-
-[![Skills](https://skillicons.dev/icons?i=html,css,js,react,python,mysql,git,github,flask,pytorch,tensorflow,vscode&perline=11)](https://skillicons.dev)
-
-</div>
-
-| Area | Technologies |
-|------|----------------|
-| **Frontend** | HTML, CSS, JavaScript, React |
-| **Backend** | Python, Flask |
-| **Database** | MySQL |
-| **AI / ML** | PyTorch, TensorFlow, scikit-learn, Streamlit |
-| **Other** | Git, GitHub, REST APIs |
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=azraksk&show_icons=true&theme=radical&hide_border=true&include_all_commits=true)
-![GitHub streak](https://github-readme-streak-stats-eight.vercel.app/?user=azraksk&theme=radical&hide_border=true)
-
-![Top languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=azraksk&layout=compact&theme=radical&hide_border=true&langs_count=8)
-
-</div>
-
-<div align="center">
-
-### Pinned Repositories
-
-<a href="https://github.com/azraksk/decentralized-energy-trading">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=azraksk&repo=decentralized-energy-trading&theme=radical&hide_border=true" alt="decentralized-energy-trading" />
-</a>
-<a href="https://github.com/azraksk/privacy-preserving-energy-trading">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=azraksk&repo=privacy-preserving-energy-trading&theme=radical&hide_border=true" alt="privacy-preserving-energy-trading" />
-</a>
-
-</div>
+- Creator and developer of **Readhood**, a social reading application available on the App Store.
+- Former Mobile Application Development Intern at **TÜBİTAK BİLGEM**.
+- Experienced in software development, hardware systems, and AI-powered applications.
+- Currently exploring immersive 3D web experiences and creative technology.
+- Interested in building products that combine engineering with art, culture, and everyday life.
 
 ---
 
 ## Featured Projects
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**privacy-preserving-energy-trading**](https://github.com/azraksk/privacy-preserving-energy-trading) | P2P smart-city energy trading with Python blockchain and SHA-256 identities | `Python` `Blockchain` |
-| [**athlete-sport-analyzer**](https://github.com/azraksk/athlete-sport-analyzer) | Flask app that recommends sports based on physical attributes | `Python` `Flask` |
-| [**smart-city-energy-trade**](https://github.com/azraksk/smart-city-energy-trade) | Smart city energy trading simulation | `JavaScript` |
-| [**portfoy-web**](https://github.com/azraksk/portfoy-web) | Personal portfolio website | `HTML` `CSS` |
-| [**E-Commerce**](https://github.com/azraksk/E-Commerce) | E-Commerce Web Site | `PHP` |
+### Readhood — Social Reading Platform
+
+A mobile application designed to bring readers, books, and reading communities together.
+
+- Personal digital libraries and reading lists
+- Social feed and community interactions
+- Public and private book clubs
+- Reading statistics and progress tracking
+- Book discovery and personalized reading experience
+
+**Tech Stack:** React Native · Expo · TypeScript · Supabase · PostgreSQL
+
+**Status:** Published on the App Store
+
+[View on the App Store](https://apps.apple.com/app/id6835864851)
 
 ---
 
-## Activity
+### Sıradaki Durak — Istanbul & Izmir
+
+An immersive, scroll-driven web experience inspired by the public transportation systems and urban identity of Istanbul and Izmir.
+
+- Interactive 3D environments
+- Scroll-based storytelling
+- Cinematic scene transitions
+- City-specific transportation experiences
+- Performance-focused web rendering
+
+**Focus:** Creative Development · 3D Web · Interactive Storytelling
+
+---
+
+### Istanbul Museums — Immersive Digital Experience
+
+An interactive virtual journey through Istanbul's cultural and historical heritage.
+
+The project explores how web technologies can transform traditional museum presentations into immersive digital experiences.
+
+- Three-dimensional museum environments
+- Cinematic camera movements
+- Historical artifact visualization
+- Real-time lighting and reflections
+- WebGL performance optimization
+
+**Tech Stack:** Next.js · Three.js · WebGL · TypeScript
+
+**Status:** In Development
+
+---
+
+### ZERA — E-Commerce Platform
+
+A full-stack e-commerce platform developed as a Computer Engineering graduation project.
+
+- Product catalog and shopping experience
+- User authentication and database management
+- Bilingual intelligent chatbot
+- Secure payment integration
+- Responsive user interface
+
+**Tech Stack:** PHP · MySQL · JavaScript · HTML · CSS · iyzico
+
+---
+
+### Other Projects
+
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| [Privacy-Preserving Energy Trading](https://github.com/azraksk/privacy-preserving-energy-trading) | Privacy-focused P2P energy trading system | Python, Blockchain |
+| [Athlete Sport Analyzer](https://github.com/azraksk/athlete-sport-analyzer) | Sports recommendation application based on physical attributes | Python, Flask |
+| [Smart City Energy Trade](https://github.com/azraksk/smart-city-energy-trade) | Smart-city energy trading simulation | JavaScript |
+| [Decentralized Energy Trading](https://github.com/azraksk/decentralized-energy-trading) | Decentralized energy trading system | Python |
+| [E-Commerce](https://github.com/azraksk/E-Commerce) | Full-stack e-commerce website | PHP, MySQL |
+
+---
+
+## Technical Skills
 
 <div align="center">
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=azraksk&theme=react-dark&hide_border=true&area=true)](https://github.com/azraksk)
+### Languages
+
+![Languages](https://skillicons.dev/icons?i=ts,js,python,php,html,css&theme=dark)
+
+### Mobile & Frontend
+
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,threejs&theme=dark)
+
+### Backend & Database
+
+![Backend](https://skillicons.dev/icons?i=nodejs,flask,supabase,postgres,mysql&theme=dark)
+
+### AI & Machine Learning
+
+![AI](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark)
+
+### Development Tools
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=dark)
 
 </div>
 
 ---
 
+## Experience & Education
+
+| Organization | Role |
+| :--- | :--- |
+| Readhood | Independent App Developer |
+| TÜBİTAK BİLGEM | Mobile Application Development Intern |
+| GEMP | Engineering Intern |
+| IEEE Fenerbahçe University | IT Team Member |
+| TEKNOFEST 2025 | 5G Positioning Competition — Team Lead |
+
+**B.Sc. in Computer Engineering (English)**
+
+Fenerbahçe University · 2026
+
+GPA: 3.16 / 4.00 · Honor Student
+
+---
+
+## GitHub Overview
+
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=azraksk&color=F75C7E&style=for-the-badge&label=PROFILE+VIEWS)
+<img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=azraksk&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E8A5BC&text_color=c9d1d9&icon_color=E8A5BC" />
 
-**Thanks for visiting!** ⭐ Feel free to star a repo if you find something useful.
+<img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=azraksk&layout=compact&hide_border=true&bg_color=0d1117&title_color=E8A5BC&text_color=c9d1d9" />
+
+</div>
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=azraksk&bg_color=0d1117&color=E8A5BC&line=E8A5BC&point=ffffff&area=true&hide_border=true)](https://github.com/azraksk)
+
+</div>
+
+---
+
+## Let's Connect
+
+I'm open to software engineering opportunities, creative technology projects, and meaningful collaborations.
+
+<!-- Add LinkedIn, email and portfolio links here -->
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azraksk)
+
+*Building things that are as thoughtful in design as they are in engineering.*
 
 </div>
