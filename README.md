@@ -196,6 +196,7 @@ Class of 2026 · Honor Student · GPA: 3.16/4.00
 
 ## GitHub Activity
 
+
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=azraksk&show_icons=true&theme=transparent&hide_border=true&title_color=D58BA5&icon_color=D58BA5" />
@@ -206,15 +207,10 @@ Class of 2026 · Honor Student · GPA: 3.16/4.00
 
 <img width="70%" src="https://streak-stats.demolab.com?user=azraksk&theme=transparent&hide_border=true&ring=D58BA5&fire=D58BA5&currStreakLabel=D58BA5" />
 
-<br/>
-
-
-<img src="https://ghchart.rshah.org/D58BA5/azraksk" alt="GitHub Contribution Calendar" width="100%"/>
-
 </div>
 
-
 ---
+
 
 ## Let's Connect
 
